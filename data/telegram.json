@@ -166,66 +166,16 @@
     "47b8db586ecca9fa3320055b@calendarios-cb-arganda|viernes|2026-11-28",
     "7ecaeab301ddbdefd1d0e7a4@calendarios-cb-arganda|rival_renombrado|2026-11-27T20:50+01:00",
     "5aaf25f6978296cad69c3519@calendarios-cb-arganda|rival_renombrado|2026-11-27T20:50+01:00",
-    "28233e46303352c0ab4d3f0f@calendarios-cb-arganda|viernes|2026-11-28"
+    "28233e46303352c0ab4d3f0f@calendarios-cb-arganda|viernes|2026-11-28",
+    "bd376e299f5a30f985793969@calendarios-cb-arganda|hora_confirmada|2026-12-01T00:58+01:00",
+    "f8886aaee04133a2721becd4@calendarios-cb-arganda|cambio_fecha|2026-12-01T00:58+01:00",
+    "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda|cambio_fecha|2026-12-01T00:58+01:00",
+    "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda|cambio_hora|2026-12-01T00:58+01:00",
+    "47b8db586ecca9fa3320055b@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00",
+    "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|hora_confirmada|2026-12-01T00:58+01:00",
+    "28233e46303352c0ab4d3f0f@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00"
   ],
-  "pendientes": [
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "cadete-masc-1-ano",
-      "id": "bd376e299f5a30f985793969@calendarios-cb-arganda|hora_confirmada|2026-12-01T00:58+01:00",
-      "texto": "🔄 CAMBIO DE HORA\n\n🏀 CB Arganda Cadete 1º Año\n🆚 BALONCESTO FUENLABRADA 2012\n\n🕐 Antes: Pendiente (se mostraba a las 00:00)\n🕐 Ahora: 17:30\n\n📅 Sábado 12/12/2026\n📍 EL ARROYO, PABELLON\n\n📅 Calendario: Cadete 1º Año",
-      "uid": "bd376e299f5a30f985793969@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "cadete-masc-1-ano",
-      "id": "f8886aaee04133a2721becd4@calendarios-cb-arganda|cambio_fecha|2026-12-01T00:58+01:00",
-      "texto": "📅 CAMBIO DE FECHA\n\n🏀 CB Arganda Cadete 1º Año\n🆚 FUNDAL ALCOBENDAS \"C\"\n\n📅 Antes: Sábado 19/12/2026\n📅 Ahora: Sábado 03/04/2027\n\n🕐 Hora: Pendiente de confirmación (se muestra a las 00:00)\n📍 Pabellón: VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL)\n\n📅 Calendario: Cadete 1º Año",
-      "uid": "f8886aaee04133a2721becd4@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "cadete-masc-1-ano",
-      "id": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda|cambio_fecha|2026-12-01T00:58+01:00",
-      "texto": "📅 CAMBIO DE FECHA\n\n🏀 CB Arganda Cadete 1º Año\n🆚 FUNDAL ALCOBENDAS \"C\"\n\n📅 Antes: Sábado 03/04/2027\n📅 Ahora: Sábado 19/12/2026\n\n🕐 Hora: 13:15\n📍 Pabellón: PEDRO FERRANDIZ, PABELLON\n\n📅 Calendario: Cadete 1º Año",
-      "uid": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "cadete-masc-1-ano",
-      "id": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda|cambio_hora|2026-12-01T00:58+01:00",
-      "texto": "🔄 CAMBIO DE HORA\n\n🏀 CB Arganda Cadete 1º Año\n🆚 FUNDAL ALCOBENDAS \"C\"\n\n🕐 Antes: 16:00\n🕐 Ahora: 13:15\n\n📅 Sábado 19/12/2026\n📍 PEDRO FERRANDIZ, PABELLON\n\n📅 Calendario: Cadete 1º Año",
-      "uid": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "47b8db586ecca9fa3320055b@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00",
-      "texto": "🔄 INFORMACIÓN ACTUALIZADA\n\n🏀 CB Arganda Infantil 1º Año\n🆚 SAN VIATOR \"B\"\n\n🏁 Resultado: SAN VIATOR \"B\" 63-12 CB ARGANDA\n\n📅 Fecha: Sábado 28/11/2026\n🕐 Hora: 11:15\n📍 Pabellón: PEPE DOMAICA, PABELLON Pista 2\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "47b8db586ecca9fa3320055b@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|hora_confirmada|2026-12-01T00:58+01:00",
-      "texto": "🔄 CAMBIO DE HORA\n\n🏀 CB Arganda Infantil 1º Año\n🆚 COLEGIO LOS SAUCES\n\n🕐 Antes: Pendiente (se mostraba a las 00:00)\n🕐 Ahora: 09:45\n\n📅 Sábado 12/12/2026\n📍 VIRGEN DEL CARMEN, Pista 1\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-01T00:58+01:00",
-      "equipo": "infantil-masc-pref",
-      "id": "28233e46303352c0ab4d3f0f@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00",
-      "texto": "🔄 INFORMACIÓN ACTUALIZADA\n\n🏀 CB Arganda Infantil Preferente Masc.\n🆚 VALCUDE ALCOBENDAS VERDE\n\n🏁 Resultado: CB ARGANDA 19-70 VALCUDE ALCOBENDAS VERDE\n\n📅 Fecha: Sábado 28/11/2026\n🕐 Hora: 11:30\n📍 Pabellón: VIRGEN DEL CARMEN, Pista 1\n\n📅 Calendario: Infantil Preferente Masc.",
-      "uid": "28233e46303352c0ab4d3f0f@calendarios-cb-arganda"
-    }
-  ],
-  "ultimo_envio": "2026-11-27T20:51+01:00",
+  "pendientes": [],
+  "ultimo_envio": "2026-12-01T00:59+01:00",
   "ultimo_error": null
 }
