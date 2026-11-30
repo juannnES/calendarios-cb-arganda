@@ -16,7 +16,8 @@
     "2026-11-16-lunes": "2026-11-16T21:51+01:00",
     "2026-11-20-viernes": "2026-11-20T20:00+01:00",
     "2026-11-23-lunes": "2026-11-23T23:29+01:00",
-    "2026-11-27-viernes": "2026-11-27T20:50+01:00"
+    "2026-11-27-viernes": "2026-11-27T20:50+01:00",
+    "2026-11-30-lunes": "2026-12-01T00:58+01:00"
   },
   "equipos": {
     "cadete-masc-1-ano": {
@@ -80,7 +81,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "75ec120443f0ccd7d8517a7b@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -141,7 +142,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "1534eb24de28d17c39faf020@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -201,7 +202,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "231ed9bb7a409a1a25e2bcc2@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -262,7 +263,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "a4b413f20f036d7438ab5420@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -317,7 +318,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "5e45d2d5a13f64dd26861491@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -378,7 +379,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "a3d34502da0a256ea378ed35@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -427,7 +428,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "426beb68918a87ca8e0383a9@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -459,19 +460,24 @@
               "detalle": "BALONCESTO FUENLABRADA 2012 - CB ARGANDA → BALONCESTO FUENLABRADA 2012 - CARNICERIA DMORATA ARGANDA",
               "en": "2026-10-05T23:55+02:00",
               "tipo": "rival_renombrado"
+            },
+            {
+              "detalle": "17:30",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "hora_confirmada"
             }
           ],
-          "hora": null,
+          "hora": "17:30",
           "jornada": 9,
           "local": "BALONCESTO FUENLABRADA 2012",
           "marcador": null,
-          "modificado": "2026-10-05T23:55+02:00",
+          "modificado": "2026-12-01T00:58+01:00",
           "pabellon": "EL ARROYO, PABELLON",
           "rival": "BALONCESTO FUENLABRADA 2012",
-          "secuencia": 1,
+          "secuencia": 2,
           "texto_estado": null,
           "uid": "bd376e299f5a30f985793969@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -491,7 +497,7 @@
           "discrepancias": [],
           "equipo_fbm": "CARNICERIA DMORATA ARGANDA",
           "estado": "programado",
-          "fecha": "2026-12-19",
+          "fecha": "2027-04-03",
           "grupo_id": "17743",
           "historial": [
             {
@@ -503,19 +509,24 @@
               "detalle": "CB ARGANDA - FUNDAL ALCOBENDAS \"C\" → CARNICERIA DMORATA ARGANDA - FUNDAL ALCOBENDAS \"C\"",
               "en": "2026-10-05T23:55+02:00",
               "tipo": "rival_renombrado"
+            },
+            {
+              "detalle": "19/12/2026 → 03/04/2027",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "cambio_fecha"
             }
           ],
           "hora": null,
           "jornada": 10,
           "local": "CARNICERIA DMORATA ARGANDA",
           "marcador": null,
-          "modificado": "2026-10-05T23:55+02:00",
+          "modificado": "2026-12-01T00:58+01:00",
           "pabellon": "VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL)",
           "rival": "FUNDAL ALCOBENDAS \"C\"",
-          "secuencia": 1,
+          "secuencia": 2,
           "texto_estado": null,
           "uid": "f8886aaee04133a2721becd4@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -559,7 +570,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "8386830104e9356c8f5db420@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -603,7 +614,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "b766969a0870198b440cb57e@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -647,7 +658,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "9ec20b66d40e6b9f071cc997@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -691,7 +702,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "e257db6074f4a71e7442527a@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -740,7 +751,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "c9edfc920e10fdb6ab7811b1@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -784,7 +795,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "495b6c42dcb62540e37b3b41@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -828,7 +839,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "22be1bb406dadd2cd0c07881@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -894,7 +905,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "94a1c2f9ce7d45e4ffb5cb04@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -938,7 +949,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "85000579a5aabb30dd0813a1@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -958,7 +969,7 @@
           "discrepancias": [],
           "equipo_fbm": "CARNICERIA DMORATA ARGANDA",
           "estado": "programado",
-          "fecha": "2027-04-03",
+          "fecha": "2026-12-19",
           "grupo_id": "17743",
           "historial": [
             {
@@ -970,19 +981,29 @@
               "detalle": "FUNDAL ALCOBENDAS \"C\" - CB ARGANDA → FUNDAL ALCOBENDAS \"C\" - CARNICERIA DMORATA ARGANDA",
               "en": "2026-10-05T23:55+02:00",
               "tipo": "rival_renombrado"
+            },
+            {
+              "detalle": "03/04/2027 → 19/12/2026",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "cambio_fecha"
+            },
+            {
+              "detalle": "16:00 → 13:15",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "cambio_hora"
             }
           ],
-          "hora": "16:00",
+          "hora": "13:15",
           "jornada": 21,
           "local": "FUNDAL ALCOBENDAS \"C\"",
           "marcador": null,
-          "modificado": "2026-10-05T23:55+02:00",
+          "modificado": "2026-12-01T00:58+01:00",
           "pabellon": "PEDRO FERRANDIZ, PABELLON",
           "rival": "FUNDAL ALCOBENDAS \"C\"",
-          "secuencia": 1,
+          "secuencia": 2,
           "texto_estado": null,
           "uid": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1026,7 +1047,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "c8f5b057be677cc9be96b2ba@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1034,7 +1055,7 @@
           "visitante": "OLIMPICO 64"
         }
       },
-      "ultima_comprobacion": "2026-11-27T20:50+01:00"
+      "ultima_comprobacion": "2026-12-01T00:58+01:00"
     },
     "infantil-masc-1-ano": {
       "avisos_telegram_desde": "2026-09-25T21:33+02:00",
@@ -1087,7 +1108,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "1da4b2c993e8aab4a80eae56@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1138,7 +1159,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "2d35bc056dd6ff97db9f88dd@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1193,7 +1214,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "dd7a2d9a4473053d9fd55450@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1249,7 +1270,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "d66eee286ed7717c01d6f207@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1293,22 +1314,27 @@
               "detalle": "13:00 → 11:15",
               "en": "2026-11-20T20:00+01:00",
               "tipo": "cambio_hora"
+            },
+            {
+              "detalle": "63-12",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "resultado"
             }
           ],
           "hora": "11:15",
           "jornada": 6,
           "local": "SAN VIATOR \"B\"",
-          "marcador": null,
-          "modificado": "2026-11-20T20:00+01:00",
+          "marcador": "63-12",
+          "modificado": "2026-12-01T00:58+01:00",
           "pabellon": "PEPE DOMAICA, PABELLON Pista 2",
           "rival": "SAN VIATOR \"B\"",
-          "secuencia": 2,
+          "secuencia": 3,
           "texto_estado": null,
           "uid": "47b8db586ecca9fa3320055b@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
-            "en": "2026-11-27T20:50+01:00",
-            "tipo": "viernes"
+            "en": null,
+            "tipo": "provisional"
           },
           "visitante": "CB ARGANDA"
         },
@@ -1332,19 +1358,24 @@
               "detalle": "12/12/2026 hora pendiente",
               "en": "2026-10-09T22:03+02:00",
               "tipo": "nuevo"
+            },
+            {
+              "detalle": "09:45",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "hora_confirmada"
             }
           ],
-          "hora": null,
+          "hora": "09:45",
           "jornada": 7,
           "local": "CB ARGANDA",
           "marcador": null,
-          "modificado": "2026-10-09T22:03+02:00",
+          "modificado": "2026-12-01T00:58+01:00",
           "pabellon": "VIRGEN DEL CARMEN, Pista 1",
           "rival": "COLEGIO LOS SAUCES",
-          "secuencia": 0,
+          "secuencia": 1,
           "texto_estado": null,
           "uid": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1383,7 +1414,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "3e9874ccdc81f5681112e452@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1422,7 +1453,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "9d10299043c566b0735d733e@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1430,7 +1461,7 @@
           "visitante": "VILLALBA \"B\" FOTOQUO"
         }
       },
-      "ultima_comprobacion": "2026-11-27T20:50+01:00"
+      "ultima_comprobacion": "2026-12-01T00:58+01:00"
     },
     "infantil-masc-pref": {
       "avisos_telegram_desde": "2026-09-25T21:33+02:00",
@@ -1483,7 +1514,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "ef1228f6574737b502b06a93@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1538,7 +1569,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "c4636bb1c32428318580de8a@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1594,7 +1625,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "9c9ba5f0076ba735eab0d8f4@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1644,7 +1675,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "5f7d170cc9b20396a653cb33@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1700,7 +1731,7 @@
           "secuencia": 2,
           "texto_estado": null,
           "uid": "b77ebcb98fabd3268f3d96bc@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1761,7 +1792,7 @@
           "secuencia": 3,
           "texto_estado": null,
           "uid": "77b62fd89cf4a1526aa80649@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1805,7 +1836,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "aa44e7f4d69924c4bdf2cbf5@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1849,7 +1880,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "7ecaeab301ddbdefd1d0e7a4@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1893,7 +1924,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1932,7 +1963,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "9f8be9d52fb38ae0e094ca19@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -1971,7 +2002,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "cbe25a3e8f61b80b7d51947b@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2010,7 +2041,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "463c0caef13b709a94a4051e@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2049,7 +2080,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "f2340b06d8459a60ff26e089@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2093,7 +2124,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "14b8893b7b7a7d79b3d408a7@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2132,7 +2163,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "09f07edf958bbfc2764ac68d@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2171,7 +2202,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "fe0349c78be031e604fe23db@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2210,7 +2241,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "40cfaae7629d0bbd036b9e7e@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2254,22 +2285,27 @@
               "detalle": "VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL) (MALLORCA, S/N, Arganda del Rey) → VIRGEN DEL CARMEN, Pista 1 (MALLORCA, S/N, Arganda del Rey)",
               "en": "2026-11-16T21:51+01:00",
               "tipo": "cambio_pabellon"
+            },
+            {
+              "detalle": "19-70",
+              "en": "2026-12-01T00:58+01:00",
+              "tipo": "resultado"
             }
           ],
           "hora": "11:30",
           "jornada": 18,
           "local": "CB ARGANDA",
-          "marcador": null,
-          "modificado": "2026-11-16T21:51+01:00",
+          "marcador": "19-70",
+          "modificado": "2026-12-01T00:58+01:00",
           "pabellon": "VIRGEN DEL CARMEN, Pista 1",
           "rival": "VALCUDE ALCOBENDAS VERDE",
-          "secuencia": 2,
+          "secuencia": 3,
           "texto_estado": null,
           "uid": "28233e46303352c0ab4d3f0f@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
-            "en": "2026-11-27T20:50+01:00",
-            "tipo": "viernes"
+            "en": null,
+            "tipo": "provisional"
           },
           "visitante": "VALCUDE ALCOBENDAS VERDE"
         },
@@ -2310,7 +2346,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "5aaf25f6978296cad69c3519@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2354,7 +2390,7 @@
           "secuencia": 1,
           "texto_estado": null,
           "uid": "7009f81b87f7600b8420097d@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2393,7 +2429,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "cad60f4102a3d542bd852f33@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2432,7 +2468,7 @@
           "secuencia": 0,
           "texto_estado": null,
           "uid": "2340963cf18f1aa7e086d055@calendarios-cb-arganda",
-          "ultima_comprobacion": "2026-11-27T20:50+01:00",
+          "ultima_comprobacion": "2026-12-01T00:58+01:00",
           "verificacion": {
             "en": null,
             "tipo": "provisional"
@@ -2440,12 +2476,12 @@
           "visitante": "SALTIUM ALCORCÓN BASKET \"B\""
         }
       },
-      "ultima_comprobacion": "2026-11-27T20:50+01:00"
+      "ultima_comprobacion": "2026-12-01T00:58+01:00"
     }
   },
   "ultima_ejecucion": {
-    "en": "2026-11-27T20:50+01:00",
-    "modo": "viernes",
+    "en": "2026-12-01T00:58+01:00",
+    "modo": "lunes",
     "temporada": "2026-27"
   },
   "version": 1
