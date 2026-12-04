@@ -1,49 +1,6 @@
 {
   "avisos": [],
-  "cambios": [
-    {
-      "calendario": "cadete-masc-1-ano",
-      "detalle": "17:30",
-      "partido": "BALONCESTO FUENLABRADA 2012 vs CB Arganda",
-      "tipo": "hora_confirmada"
-    },
-    {
-      "calendario": "cadete-masc-1-ano",
-      "detalle": "19/12/2026 → 03/04/2027",
-      "partido": "CB Arganda vs FUNDAL ALCOBENDAS \"C\"",
-      "tipo": "cambio_fecha"
-    },
-    {
-      "calendario": "cadete-masc-1-ano",
-      "detalle": "03/04/2027 → 19/12/2026",
-      "partido": "FUNDAL ALCOBENDAS \"C\" vs CB Arganda",
-      "tipo": "cambio_fecha"
-    },
-    {
-      "calendario": "cadete-masc-1-ano",
-      "detalle": "16:00 → 13:15",
-      "partido": "FUNDAL ALCOBENDAS \"C\" vs CB Arganda",
-      "tipo": "cambio_hora"
-    },
-    {
-      "calendario": "infantil-masc-1-ano",
-      "detalle": "63-12",
-      "partido": "SAN VIATOR \"B\" vs CB Arganda",
-      "tipo": "resultado"
-    },
-    {
-      "calendario": "infantil-masc-1-ano",
-      "detalle": "09:45",
-      "partido": "CB Arganda vs COLEGIO LOS SAUCES",
-      "tipo": "hora_confirmada"
-    },
-    {
-      "calendario": "infantil-masc-pref",
-      "detalle": "19-70",
-      "partido": "CB Arganda vs VALCUDE ALCOBENDAS VERDE",
-      "tipo": "resultado"
-    }
-  ],
+  "cambios": [],
   "equipos": {
     "cadete-masc-1-ano": {
       "archivo_ics": "cadete-masculino-1-ano.ics",
@@ -95,6 +52,6 @@
     }
   },
   "resultado": "ok",
-  "tipo": "comprobación de las 17:00 del lunes",
-  "ultima_comprobacion_correcta": "2026-12-01T00:58+01:00"
+  "tipo": "confirmación final de las 17:00 del viernes",
+  "ultima_comprobacion_correcta": "2026-12-04T20:39+01:00"
 }
