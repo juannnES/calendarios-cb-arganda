@@ -173,74 +173,17 @@
     "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda|cambio_hora|2026-12-01T00:58+01:00",
     "47b8db586ecca9fa3320055b@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00",
     "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|hora_confirmada|2026-12-01T00:58+01:00",
-    "28233e46303352c0ab4d3f0f@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00"
+    "28233e46303352c0ab4d3f0f@calendarios-cb-arganda|resultado|2026-12-01T00:58+01:00",
+    "bd376e299f5a30f985793969@calendarios-cb-arganda|lunes|2026-12-12",
+    "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|cambio_hora|2026-12-08T01:23+01:00",
+    "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|cambio_pabellon|2026-12-08T01:23+01:00",
+    "3e9874ccdc81f5681112e452@calendarios-cb-arganda|hora_confirmada|2026-12-08T01:23+01:00",
+    "3e9874ccdc81f5681112e452@calendarios-cb-arganda|cambio_pabellon|2026-12-08T01:23+01:00",
+    "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|lunes|2026-12-12",
+    "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda|hora_confirmada|2026-12-08T01:23+01:00",
+    "7ecaeab301ddbdefd1d0e7a4@calendarios-cb-arganda|lunes|2026-12-12"
   ],
-  "pendientes": [
-    {
-      "clase": "VERIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "cadete-masc-1-ano",
-      "id": "bd376e299f5a30f985793969@calendarios-cb-arganda|lunes|2026-12-12",
-      "texto": "🔎 PARTIDO DETECTADO\n\n🏀 CB Arganda Cadete 1º Año\n🆚 BALONCESTO FUENLABRADA 2012\n\n📅 Sábado 12/12/2026\n🕐 17:30\n📍 EL ARROYO, PABELLON\n\nEstado: VERIFICADO\n\nPróxima comprobación:\nViernes 17:05\n\n📅 Calendario: Cadete 1º Año",
-      "uid": "bd376e299f5a30f985793969@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|cambio_hora|2026-12-08T01:23+01:00",
-      "texto": "🔄 CAMBIO DE HORA\n\n🏀 CB Arganda Infantil 1º Año\n🆚 COLEGIO LOS SAUCES\n\n🕐 Antes: 09:45\n🕐 Ahora: 09:00\n\n📅 Sábado 12/12/2026\n📍 LEON FELIPE, SALA ESCOLAR\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|cambio_pabellon|2026-12-08T01:23+01:00",
-      "texto": "📍 CAMBIO DE PABELLÓN\n\n🏀 CB Arganda Infantil 1º Año\n🆚 COLEGIO LOS SAUCES\n\n📍 Antes:\nVIRGEN DEL CARMEN, Pista 1\nMALLORCA, S/N, Arganda del Rey\n\n📍 Ahora:\nLEON FELIPE, SALA ESCOLAR\nCALLE LEON FELIPE, S/N, Arganda del Rey\n\n📅 Sábado 12/12/2026\n🕐 09:00\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "3e9874ccdc81f5681112e452@calendarios-cb-arganda|hora_confirmada|2026-12-08T01:23+01:00",
-      "texto": "🔄 CAMBIO DE HORA\n\n🏀 CB Arganda Infantil 1º Año\n🆚 DISTRITO OLIMPICO CANILLEJAS\n\n🕐 Antes: Pendiente (se mostraba a las 00:00)\n🕐 Ahora: 20:30\n\n📅 Sábado 19/12/2026\n📍 JULIAN MARIAS, PABELLON CEIP\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "3e9874ccdc81f5681112e452@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "3e9874ccdc81f5681112e452@calendarios-cb-arganda|cambio_pabellon|2026-12-08T01:23+01:00",
-      "texto": "📍 CAMBIO DE PABELLÓN\n\n🏀 CB Arganda Infantil 1º Año\n🆚 DISTRITO OLIMPICO CANILLEJAS\n\n📍 Antes:\nFERNANDO CARRO/LAS ROSAS, C.D.M.\nCALLE LIVERPOOL, 9, Madrid\n\n📍 Ahora:\nJULIAN MARIAS, PABELLON CEIP\nBUDAPEST, 11 (entrada c/ OSLO), Madrid\n\n📅 Sábado 19/12/2026\n🕐 20:30\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "3e9874ccdc81f5681112e452@calendarios-cb-arganda"
-    },
-    {
-      "clase": "VERIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-1-ano",
-      "id": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda|lunes|2026-12-12",
-      "texto": "🔎 PARTIDO DETECTADO\n\n🏀 CB Arganda Infantil 1º Año\n🆚 COLEGIO LOS SAUCES\n\n📅 Sábado 12/12/2026\n🕐 09:00\n📍 LEON FELIPE, SALA ESCOLAR\n\nEstado: VERIFICADO\n\nPróxima comprobación:\nViernes 17:05\n\n📅 Calendario: Infantil 1º Año",
-      "uid": "f326fa4c546186a7dfd8ba06@calendarios-cb-arganda"
-    },
-    {
-      "clase": "MODIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-pref",
-      "id": "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda|hora_confirmada|2026-12-08T01:23+01:00",
-      "texto": "🔄 CAMBIO DE HORA\n\n🏀 CB Arganda Infantil Preferente Masc.\n🆚 C.D.I. ROZASBASKET ALEX\n\n🕐 Antes: Pendiente (se mostraba a las 00:00)\n🕐 Ahora: 18:00\n\n📅 Sábado 19/12/2026\n📍 I.E.S. JOSE GARCIA NIETO, PABELLON\n\n📅 Calendario: Infantil Preferente Masc.",
-      "uid": "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda"
-    },
-    {
-      "clase": "VERIFICADO",
-      "creado": "2026-12-08T01:23+01:00",
-      "equipo": "infantil-masc-pref",
-      "id": "7ecaeab301ddbdefd1d0e7a4@calendarios-cb-arganda|lunes|2026-12-12",
-      "texto": "🔎 PARTIDO DETECTADO\n\n🏀 CB Arganda Infantil Preferente Masc.\n🆚 (RETIRADO) JYA FOTOVOLTAICA CB NAVALCARNERO\n\n📅 Sábado 12/12/2026\n🕐 Pendiente de confirmación (se muestra a las 00:00)\n📍 VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL)\n\nEstado: VERIFICADO\n\nPróxima comprobación:\nViernes 17:05\n\n📅 Calendario: Infantil Preferente Masc.",
-      "uid": "7ecaeab301ddbdefd1d0e7a4@calendarios-cb-arganda"
-    }
-  ],
-  "ultimo_envio": "2026-12-01T00:59+01:00",
+  "pendientes": [],
+  "ultimo_envio": "2026-12-08T01:24+01:00",
   "ultimo_error": null
 }
