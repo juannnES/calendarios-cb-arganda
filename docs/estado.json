@@ -1,6 +1,37 @@
 {
   "avisos": [],
-  "cambios": [],
+  "cambios": [
+    {
+      "calendario": "infantil-masc-1-ano",
+      "detalle": "09:45 → 09:00",
+      "partido": "CB Arganda vs COLEGIO LOS SAUCES",
+      "tipo": "cambio_hora"
+    },
+    {
+      "calendario": "infantil-masc-1-ano",
+      "detalle": "VIRGEN DEL CARMEN, Pista 1 (MALLORCA, S/N, Arganda del Rey) → LEON FELIPE, SALA ESCOLAR (CALLE LEON FELIPE, S/N, Arganda del Rey)",
+      "partido": "CB Arganda vs COLEGIO LOS SAUCES",
+      "tipo": "cambio_pabellon"
+    },
+    {
+      "calendario": "infantil-masc-1-ano",
+      "detalle": "20:30",
+      "partido": "DISTRITO OLIMPICO CANILLEJAS vs CB Arganda",
+      "tipo": "hora_confirmada"
+    },
+    {
+      "calendario": "infantil-masc-1-ano",
+      "detalle": "FERNANDO CARRO/LAS ROSAS, C.D.M. (CALLE LIVERPOOL, 9, Madrid) → JULIAN MARIAS, PABELLON CEIP (BUDAPEST, 11 (entrada c/ OSLO), Madrid)",
+      "partido": "DISTRITO OLIMPICO CANILLEJAS vs CB Arganda",
+      "tipo": "cambio_pabellon"
+    },
+    {
+      "calendario": "infantil-masc-pref",
+      "detalle": "18:00",
+      "partido": "C.D.I. ROZASBASKET ALEX vs CB Arganda",
+      "tipo": "hora_confirmada"
+    }
+  ],
   "equipos": {
     "cadete-masc-1-ano": {
       "archivo_ics": "cadete-masculino-1-ano.ics",
@@ -25,12 +56,12 @@
         "Infantil Masc. 1ºaño - PRIMERA FASE - GRUPO 7"
       ],
       "partidos_en_calendario": 8,
-      "partidos_sin_hora": 2,
+      "partidos_sin_hora": 1,
       "proximo_partido": {
         "fecha": "2026-12-12",
-        "hora": "09:45",
+        "hora": "09:00",
         "local": "CB ARGANDA",
-        "pabellon": "VIRGEN DEL CARMEN, Pista 1",
+        "pabellon": "LEON FELIPE, SALA ESCOLAR",
         "visitante": "COLEGIO LOS SAUCES"
       }
     },
@@ -41,7 +72,7 @@
         "Infantil Masc. Pref. - PRIMERA 1ª DIVISION - GRUPO 2"
       ],
       "partidos_en_calendario": 22,
-      "partidos_sin_hora": 14,
+      "partidos_sin_hora": 13,
       "proximo_partido": {
         "fecha": "2026-12-12",
         "hora": null,
@@ -52,6 +83,6 @@
     }
   },
   "resultado": "ok",
-  "tipo": "confirmación final de las 17:00 del viernes",
-  "ultima_comprobacion_correcta": "2026-12-04T20:39+01:00"
+  "tipo": "comprobación de las 17:00 del lunes",
+  "ultima_comprobacion_correcta": "2026-12-08T01:23+01:00"
 }
