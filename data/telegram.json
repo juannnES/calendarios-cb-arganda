@@ -250,5 +250,8 @@
     }
   ],
   "ultimo_envio": "2026-12-08T01:24+01:00",
-  "ultimo_error": null
+  "ultimo_error": {
+    "detalle": "No se pudo conectar con Telegram: TimeoutError: The read operation timed out",
+    "en": "2026-12-12T05:00+01:00"
+  }
 }
