@@ -3,33 +3,15 @@
   "cambios": [
     {
       "calendario": "cadete-masc-1-ano",
-      "detalle": "11:30",
-      "partido": "CB Arganda vs C.B. COSLADA",
-      "tipo": "hora_confirmada"
-    },
-    {
-      "calendario": "cadete-masc-1-ano",
-      "detalle": "VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL) (MALLORCA, S/N, Arganda del Rey) → VIRGEN DEL CARMEN, Pista 3 (MALLORCA, S/N, Arganda del Rey)",
-      "partido": "CB Arganda vs C.B. COSLADA",
-      "tipo": "cambio_pabellon"
+      "detalle": "92-33",
+      "partido": "BALONCESTO FUENLABRADA 2012 vs CB Arganda",
+      "tipo": "resultado"
     },
     {
       "calendario": "infantil-masc-1-ano",
-      "detalle": "17:00",
-      "partido": "CB Arganda vs VILLALBA \"B\" FOTOQUO",
-      "tipo": "hora_confirmada"
-    },
-    {
-      "calendario": "infantil-masc-pref",
-      "detalle": "17:00",
-      "partido": "CB Arganda vs FUNDAL ALCOBENDAS \"C\"",
-      "tipo": "hora_confirmada"
-    },
-    {
-      "calendario": "infantil-masc-pref",
-      "detalle": "VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL) (MALLORCA, S/N, Arganda del Rey) → VIRGEN DEL CARMEN, Pista 2 (MALLORCA, S/N, Arganda del Rey)",
-      "partido": "CB Arganda vs FUNDAL ALCOBENDAS \"C\"",
-      "tipo": "cambio_pabellon"
+      "detalle": "65-42",
+      "partido": "CB Arganda vs COLEGIO LOS SAUCES",
+      "tipo": "resultado"
     }
   ],
   "equipos": {
@@ -42,10 +24,10 @@
       "partidos_en_calendario": 20,
       "partidos_sin_hora": 10,
       "proximo_partido": {
-        "fecha": "2026-12-12",
-        "hora": "17:30",
-        "local": "BALONCESTO FUENLABRADA 2012",
-        "pabellon": "EL ARROYO, PABELLON",
+        "fecha": "2026-12-19",
+        "hora": "13:15",
+        "local": "FUNDAL ALCOBENDAS \"C\"",
+        "pabellon": "PEDRO FERRANDIZ, PABELLON",
         "visitante": "CARNICERIA DMORATA ARGANDA"
       }
     },
@@ -58,11 +40,11 @@
       "partidos_en_calendario": 8,
       "partidos_sin_hora": 0,
       "proximo_partido": {
-        "fecha": "2026-12-12",
-        "hora": "09:00",
-        "local": "CB ARGANDA",
-        "pabellon": "LEON FELIPE, SALA ESCOLAR",
-        "visitante": "COLEGIO LOS SAUCES"
+        "fecha": "2026-12-19",
+        "hora": "20:30",
+        "local": "DISTRITO OLIMPICO CANILLEJAS",
+        "pabellon": "JULIAN MARIAS, PABELLON CEIP",
+        "visitante": "CB ARGANDA"
       }
     },
     "infantil-masc-pref": {
@@ -72,17 +54,17 @@
         "Infantil Masc. Pref. - PRIMERA 1ª DIVISION - GRUPO 2"
       ],
       "partidos_en_calendario": 22,
-      "partidos_sin_hora": 12,
+      "partidos_sin_hora": 11,
       "proximo_partido": {
-        "fecha": "2026-12-12",
-        "hora": null,
-        "local": "CB ARGANDA",
-        "pabellon": "VIRGEN DEL CARMEN, PABELLON (PISTA CENTRAL)",
-        "visitante": "(RETIRADO) JYA FOTOVOLTAICA CB NAVALCARNERO"
+        "fecha": "2026-12-19",
+        "hora": "18:00",
+        "local": "C.D.I. ROZASBASKET ALEX",
+        "pabellon": "I.E.S. JOSE GARCIA NIETO, PABELLON",
+        "visitante": "CB ARGANDA"
       }
     }
   },
   "resultado": "ok",
   "tipo": "confirmación final de las 17:00 del viernes",
-  "ultima_comprobacion_correcta": "2026-12-12T05:00+01:00"
+  "ultima_comprobacion_correcta": "2026-12-18T17:39+01:00"
 }
