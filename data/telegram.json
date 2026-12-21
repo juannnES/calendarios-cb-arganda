@@ -196,7 +196,32 @@
     "3e9874ccdc81f5681112e452@calendarios-cb-arganda|viernes|2026-12-19",
     "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda|viernes|2026-12-19"
   ],
-  "pendientes": [],
+  "pendientes": [
+    {
+      "clase": "MODIFICADO",
+      "creado": "2026-12-21T21:07+01:00",
+      "equipo": "cadete-masc-1-ano",
+      "id": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda|resultado|2026-12-21T21:07+01:00",
+      "texto": "🔄 INFORMACIÓN ACTUALIZADA\n\n🏀 CB Arganda Cadete 1º Año\n🆚 FUNDAL ALCOBENDAS \"C\"\n\n🏁 Resultado: FUNDAL ALCOBENDAS \"C\" 100-37 CARNICERIA DMORATA ARGANDA\n\n📅 Fecha: Sábado 19/12/2026\n🕐 Hora: 13:15\n📍 Pabellón: PEDRO FERRANDIZ, PABELLON\n\n📅 Calendario: Cadete 1º Año",
+      "uid": "fbdeea6199c8a4cb2e19b563@calendarios-cb-arganda"
+    },
+    {
+      "clase": "MODIFICADO",
+      "creado": "2026-12-21T21:07+01:00",
+      "equipo": "infantil-masc-1-ano",
+      "id": "3e9874ccdc81f5681112e452@calendarios-cb-arganda|resultado|2026-12-21T21:07+01:00",
+      "texto": "🔄 INFORMACIÓN ACTUALIZADA\n\n🏀 CB Arganda Infantil 1º Año\n🆚 DISTRITO OLIMPICO CANILLEJAS\n\n🏁 Resultado: DISTRITO OLIMPICO CANILLEJAS 71-21 CB ARGANDA\n\n📅 Fecha: Sábado 19/12/2026\n🕐 Hora: 20:30\n📍 Pabellón: JULIAN MARIAS, PABELLON CEIP\n\n📅 Calendario: Infantil 1º Año",
+      "uid": "3e9874ccdc81f5681112e452@calendarios-cb-arganda"
+    },
+    {
+      "clase": "MODIFICADO",
+      "creado": "2026-12-21T21:07+01:00",
+      "equipo": "infantil-masc-pref",
+      "id": "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda|resultado|2026-12-21T21:07+01:00",
+      "texto": "🔄 INFORMACIÓN ACTUALIZADA\n\n🏀 CB Arganda Infantil Preferente Masc.\n🆚 C.D.I. ROZASBASKET ALEX\n\n🏁 Resultado: C.D.I. ROZASBASKET ALEX 62-39 CB ARGANDA\n\n📅 Fecha: Sábado 19/12/2026\n🕐 Hora: 18:00\n📍 Pabellón: I.E.S. JOSE GARCIA NIETO, PABELLON\n\n📅 Calendario: Infantil Preferente Masc.",
+      "uid": "c8d7cf73feecb19ac39105ce@calendarios-cb-arganda"
+    }
+  ],
   "ultimo_envio": "2026-12-18T17:40+01:00",
   "ultimo_error": null
 }

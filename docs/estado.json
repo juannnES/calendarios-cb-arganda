@@ -3,14 +3,20 @@
   "cambios": [
     {
       "calendario": "cadete-masc-1-ano",
-      "detalle": "92-33",
-      "partido": "BALONCESTO FUENLABRADA 2012 vs CB Arganda",
+      "detalle": "100-37",
+      "partido": "FUNDAL ALCOBENDAS \"C\" vs CB Arganda",
       "tipo": "resultado"
     },
     {
       "calendario": "infantil-masc-1-ano",
-      "detalle": "65-42",
-      "partido": "CB Arganda vs COLEGIO LOS SAUCES",
+      "detalle": "71-21",
+      "partido": "DISTRITO OLIMPICO CANILLEJAS vs CB Arganda",
+      "tipo": "resultado"
+    },
+    {
+      "calendario": "infantil-masc-pref",
+      "detalle": "62-39",
+      "partido": "C.D.I. ROZASBASKET ALEX vs CB Arganda",
       "tipo": "resultado"
     }
   ],
@@ -24,10 +30,10 @@
       "partidos_en_calendario": 20,
       "partidos_sin_hora": 10,
       "proximo_partido": {
-        "fecha": "2026-12-19",
-        "hora": "13:15",
-        "local": "FUNDAL ALCOBENDAS \"C\"",
-        "pabellon": "PEDRO FERRANDIZ, PABELLON",
+        "fecha": "2027-01-09",
+        "hora": null,
+        "local": "OLIMPICO 64",
+        "pabellon": "SAGE 2000, PABELLON",
         "visitante": "CARNICERIA DMORATA ARGANDA"
       }
     },
@@ -40,11 +46,11 @@
       "partidos_en_calendario": 8,
       "partidos_sin_hora": 0,
       "proximo_partido": {
-        "fecha": "2026-12-19",
-        "hora": "20:30",
-        "local": "DISTRITO OLIMPICO CANILLEJAS",
-        "pabellon": "JULIAN MARIAS, PABELLON CEIP",
-        "visitante": "CB ARGANDA"
+        "fecha": "2027-01-16",
+        "hora": "17:00",
+        "local": "CB ARGANDA",
+        "pabellon": "VIRGEN DEL CARMEN, Pista 1",
+        "visitante": "VILLALBA \"B\" FOTOQUO"
       }
     },
     "infantil-masc-pref": {
@@ -56,15 +62,15 @@
       "partidos_en_calendario": 22,
       "partidos_sin_hora": 11,
       "proximo_partido": {
-        "fecha": "2026-12-19",
-        "hora": "18:00",
-        "local": "C.D.I. ROZASBASKET ALEX",
-        "pabellon": "I.E.S. JOSE GARCIA NIETO, PABELLON",
-        "visitante": "CB ARGANDA"
+        "fecha": "2027-01-16",
+        "hora": "17:00",
+        "local": "CB ARGANDA",
+        "pabellon": "VIRGEN DEL CARMEN, Pista 2",
+        "visitante": "FUNDAL ALCOBENDAS \"C\""
       }
     }
   },
   "resultado": "ok",
-  "tipo": "confirmación final de las 17:00 del viernes",
-  "ultima_comprobacion_correcta": "2026-12-18T17:39+01:00"
+  "tipo": "comprobación de las 17:00 del lunes",
+  "ultima_comprobacion_correcta": "2026-12-21T21:07+01:00"
 }
