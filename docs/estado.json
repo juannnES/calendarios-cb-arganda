@@ -1,25 +1,6 @@
 {
   "avisos": [],
-  "cambios": [
-    {
-      "calendario": "cadete-masc-1-ano",
-      "detalle": "100-37",
-      "partido": "FUNDAL ALCOBENDAS \"C\" vs CB Arganda",
-      "tipo": "resultado"
-    },
-    {
-      "calendario": "infantil-masc-1-ano",
-      "detalle": "71-21",
-      "partido": "DISTRITO OLIMPICO CANILLEJAS vs CB Arganda",
-      "tipo": "resultado"
-    },
-    {
-      "calendario": "infantil-masc-pref",
-      "detalle": "62-39",
-      "partido": "C.D.I. ROZASBASKET ALEX vs CB Arganda",
-      "tipo": "resultado"
-    }
-  ],
+  "cambios": [],
   "equipos": {
     "cadete-masc-1-ano": {
       "archivo_ics": "cadete-masculino-1-ano.ics",
@@ -71,6 +52,6 @@
     }
   },
   "resultado": "ok",
-  "tipo": "comprobación de las 17:00 del lunes",
-  "ultima_comprobacion_correcta": "2026-12-21T21:07+01:00"
+  "tipo": "confirmación final de las 17:00 del viernes",
+  "ultima_comprobacion_correcta": "2026-12-25T18:32+01:00"
 }
